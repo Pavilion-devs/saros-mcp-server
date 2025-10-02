@@ -9,8 +9,6 @@
 
 This project implements a **Model Context Protocol (MCP) server** that wraps the Saros DeFi SDK, enabling AI agents, bots, and dashboards to interact with Saros liquidity pools, farms, and analytics through natural language or simple tool calls.
 
-Built for the **Saros $100K Hackathon**, this server provides a foundation for AI-powered DeFi copilots and autonomous trading agents.
-
 ## Features
 
 ### Core MCP Tools
