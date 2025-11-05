@@ -5,6 +5,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Node.js Version](https://img.shields.io/badge/node-%3E%3D18.0.0-brightgreen)](https://nodejs.org)
 
+<a href="https://glama.ai/mcp/servers/@Pavilion-devs/saros-mcp-server">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Pavilion-devs/saros-mcp-server/badge" alt="Saros Server MCP server" />
+</a>
+
 ## Overview
 
 This project implements a **Model Context Protocol (MCP) server** that wraps the Saros DeFi SDK, enabling AI agents, bots, and dashboards to interact with Saros liquidity pools, farms, and analytics through natural language or simple tool calls.
